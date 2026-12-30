@@ -1,7 +1,7 @@
 <h1 align="center">E4GL30S1NT</h1>
 
 <p align="center">
-  <img src="https://github.com/C0MPL3XDEV/E4GL30S1NT/blob/main/image/imageonline-co-roundcorner.png" alt="E4GL30S1NT logo">
+  <img src="image/banner.png" alt="E4GL30S1NT, with the 4 drawn as an eagle" width="840">
 </p>
 
 <p align="center">
